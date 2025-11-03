@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #e1caca;
+  padding: 10px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  align-items: center;
+}
